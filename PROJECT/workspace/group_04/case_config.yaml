@@ -154,6 +154,9 @@ implementation_plan: >
   - Apply our given Scenario SC4 (20% reduction in groundwater recharge) in addition to 100% pumping.
   - Compute head difference maps, drawdown profiles, and river leakage comparisons across all simulations.
   - Summarize the five quantitative evaluation metrics and export the results for further analysis.
+  - Summarize water budgets for the baseline, 100% pumping, 50% pumping, and 100% pumping with scenario SC4, comparing inflows, outflows, and net flow by component. 
+  
+  
 
 
 evaluation_metrics: >
@@ -165,21 +168,18 @@ evaluation_metrics: >
 
 deliverables: >
   - hydraulic head and drawdown/mounding maps that compare baseline, 100% concession pumping,
-    50% pumping and Scenario SC4 with 80% recharge
+    50% pumping, and 100% pumping with Scenario SC4 with 80% recharge
   - drawdown profiles across the doublet well axis and toward the Limmat River
-  - water-budget comparison tables (highlighting Limmat river leakage change)
-
-
-  Under 100% pumping, the doublet well will locally create noticeable drawdown and mounding cones, 
-  induce additional river infiltration from the river (~217 m away), and lead to a 37.6% hydraulic recirculation.
-  Reduced pumping at 50% are expected to roughly halve the head gradients, river depletion and recirculation.
-  The scenario (-20% recharge) will lower the water-table and increase drawdown effects and river infiltration.
+  - water-budget comparison tables for the four runs: inflows, outflows, and net flows 
+  highlighting Limmat river leakage change
+  
+  
 
 quality_checks: >
-  The model stability across all simulations (baseline, 50% and 100% pumping, and Scenario SC4) will be
+  The model stability across all simulations (baseline, 50% and 100% pumping, and Scenario SC4 with 100% pumping and 80% recharge baseline) will be
   verified by:
   - confirming IMS solver convergence
-  - checking that global volumetric mass balance errors will remain well below 0.5%
+  - checking that global volumetric mass balance errors will remain below 0.5%
   - ensuring that no active cells go dry and heads stay within the physical boundaries
   - checking sensitivity boundaries by comparing drawdown and river-leakage responses between 50% vs. 100%
-    pumping and baseline vs. 80% recharge.
+    pumping, and between 100% pumping with and without SC4
