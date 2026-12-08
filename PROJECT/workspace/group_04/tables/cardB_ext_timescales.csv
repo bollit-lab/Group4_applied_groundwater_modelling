@@ -1,0 +1,5 @@
+metric,what_it_measures,release_and_receptor,value,unit
+prt_mean_travel_time_days,Mean advective travel time of water particles,Injection well seeding ring -> Extraction well,14.70256205576906,days
+transport_exceedance_time_days,First regulatory threshold exceedance (Chromium (Cr-VI)),Upgradient spill -> Monitoring (extraction) well,,days
+transport_peak_time_days,Peak concentration arrival (Chromium (Cr-VI)),Upgradient spill -> Monitoring (extraction) well,138.1015408929276,days
+prt_captured_particle_fraction,Fraction of released water particles reaching extraction well,Injection well seeding ring -> Extraction well,0.5927835051546392,dimensionless

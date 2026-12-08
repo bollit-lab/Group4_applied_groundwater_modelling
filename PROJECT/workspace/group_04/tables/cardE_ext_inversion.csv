@@ -1,0 +1,12 @@
+metric,value,unit
+assigned_source_conc_mg_L,9.0,mg/L
+receptor_peak_conc_mg_L,0.0645871150725685,mg/L
+regulatory_threshold_mg_L,0.1,mg/L
+attenuation_factor,0.007176346119174277,dimensionless
+critical_source_conc_mg_L,13.934667913078053,mg/L
+safety_margin_factor,1.5482964347864503,dimensionless
+mesh_envelope_low_mg_L,11.612223260898379,mg/L
+mesh_envelope_high_mg_L,17.418334891347566,mg/L
+peak_arrival_time_days,138.1015408929276,days
+centroid_arrival_time_days,215.24944395275415,days
+centroid_minus_peak_days,77.14790305982655,days
