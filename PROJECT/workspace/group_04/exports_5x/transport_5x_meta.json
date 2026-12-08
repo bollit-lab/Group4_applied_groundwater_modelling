@@ -1,0 +1,11 @@
+{
+  "group_id": 4,
+  "scenario": "5x_source_concentration_flip_test",
+  "contaminant": "Chromium (Cr-VI)",
+  "source_conc_mg_L": 45.0,
+  "threshold_mg_L": 0.1,
+  "peak_conc_mg_L": 0.32293576020154036,
+  "t_peak_days": 138.1015408929276,
+  "t_exceedance_days": 68.11062821019355,
+  "verdict": "REACHES the well ABOVE the threshold (first exceedance at t = 68 d)"
+}
