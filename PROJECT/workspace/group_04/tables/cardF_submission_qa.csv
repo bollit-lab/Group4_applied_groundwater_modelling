@@ -1,0 +1,9 @@
+file,present,required
+run_info.json,True,True
+flow_heads_sub_base.gpkg,True,True
+flow_heads_sub_wells.gpkg,True,True
+flow_heads_sub_scenario.gpkg,True,True
+flow_budget_summary.csv,True,True
+transport_breakthrough.csv,True,True
+transport_meta.json,True,True
+pathlines_summary.csv,True,True

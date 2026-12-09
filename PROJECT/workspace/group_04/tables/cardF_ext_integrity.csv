@@ -1,0 +1,4 @@
+state_a,state_b,mutually_valid_cells,max_absolute_head_change_m,valid_a_nan_b_cells,nan_a_valid_b_cells,identical_at_export_precision
+base,scenario,4371,0.7386750990658584,0,0,False
+base,wells,4371,0.72767100989563,0,0,False
+scenario,wells,4371,0.03246543739669505,0,0,False
