@@ -1,0 +1,4 @@
+difference,max_abs_dh_m,area_pos_gt_0.5m_m2,area_abs_gt_0.5m_m2,max_abs_residual_d_plus_f_minus_c_m
+doublet_base_to_wells,0.72767100989563,98.50535000091335,240.4588000006008,0.0
+forcing_wells_to_scenario,0.03246543739669505,0.0,0.0,0.0
+combined_base_to_scenario,0.7386750990658584,98.50535000091335,240.4588000006008,0.0
