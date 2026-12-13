@@ -60,14 +60,19 @@
 # nothing, it stated the wrong number. Target state of milestone M3b; the
 # structural gate `submodel_buffer_blocks` expects zero and now gets it.
 # -------------------------------------------------------------------------
-title: "Contaminant transport with well field interactions"  # TODO: Tailor with your contaminant
+title: "Chromium (Cr-VI) transport with well field interactions"  # TODO: Tailor with your contaminant
+
+Metal plating facility chromium leak"
+      contaminant: "Chromium (Cr-VI)
 
 description: >
-  TODO: Provide 2–5 sentences describing your transport scenario. Include: contaminant type,
-  source location/type, duration (pulse vs continuous), and the key question you're addressing
-  regarding well-contaminant interactions (e.g., will pumping wells capture the plume? Does
-  injection spread contamination? What's the breakthrough time at monitoring locations?).
-
+  The Chromium is spilled upstream near Zurich mainstation in a metal plating facility. The
+  contaminant is conservative (no decay) and exhibits strong linear sorption.It's introduced
+  as a point source and treated as pulse. In the report is assessed, wether the solute plume
+  will reach the extraction well, when the peak concentration will arrive and if the regulatory
+  threshold for safe drnking water of 0.1 mg/L will be exceeded or not.
+  
+  
 # Parent flow model (the 05f-CALIBRATED MF6 / DISV steady-state field)
 # MF6 GWT base: the transport base builds on the CALIBRATED steady-state
 # MODFLOW 6 / DISV flow model produced by the flow track's 05f_calibration.ipynb
