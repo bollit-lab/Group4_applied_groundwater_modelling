@@ -1,4 +1,4 @@
-# Submission README — Group &lt;NUMBER&gt;
+# Submission README — Group &lt;04&gt;
 
 *Copy this file into your group folder, fill every `<...>` field, and include it in the
 submission ZIP.*
@@ -11,9 +11,9 @@ three-person group each member holds exactly one.
 
 | Role | Member | Ran | Deputy |
 |------|--------|-----|--------|
-| Flow steward | `<First Last>` | `case_study_flow_group_0.ipynb` | `<name>` |
-| Transport steward | `<First Last>` | `case_study_transport_group_0.ipynb` | `<name>` |
-| Export steward | `<First Last>` | `steward_export_lightweight.ipynb` + bundle QA | `<name>` |
+| Flow steward | `Mark Schaefer` | `case_study_flow_group_0.ipynb` | `Grant Kawamoto` |
+| Transport steward | `Grant Kawamoto` | `case_study_transport_group_0.ipynb` | `Thomas Bolli` |
+| Export steward | `Thomas Bolli` | `steward_export_lightweight.ipynb` + bundle QA | `Mark Schaefer` |
 
 - [ ] Every member ran at least one master or steward-export notebook themselves.
 
@@ -28,12 +28,12 @@ One row per card — state what you produced **and what your extension added**.
 
 | Member | Card | Contribution | Extension — what you computed and what you concluded |
 |--------|------|--------------|------------------------------------------------------|
-| `<name>` | `<A/B/C/D/E/F>` | `<e.g. computed the drawdown affected area and wrote the interpretation>` | `<e.g. swept the area threshold 0.1–2.0 m; the 'affected area' halves between 0.4 and 0.6 m, so the 0.5 m figure is a convention, not a boundary>` |
-| `<name>` | `<card>` | `<...>` | `<...>` |
-| `<name>` | `<card>` | `<...>` | `<...>` |
-| `<name>` | `<card>` | `<...>` | `<...>` |
-| `<name>` | `<card>` | `<...>` | `<...>` |
-| `<name>` | `<card>` | `<...>` | `<...>` |
+| `Grant Kawamoto` | `A` | `compared baseline groundwater heads with heads under full pumping at concession 120. identified a maximum drawdown of .728m and 98.51m^2 of modeled area with drawdown greater than 0.5m` | swept cutoffs from 0.1m to 2.0m to quantify how the reported drawdown and injection mound areas depend on the cutoff. showed that loweirng the cutoff from 0.5m to 0.4m increased the reported drawdown area from 98.51 to 540.55m^2 without changing the simulated heads. 
+| `Grant Kawamoto` | `C` | `compared groundwater heads at full pumping with and without SC4 to quantify the effect of a 20% recharge reduction` | `mapped where pumping or reduced recharge had the larger effect. pumping or reduced recharge had the larger effect. pumping dominated near the doublet, while reduced recharge had the larger effect in 2,340 cells. explained why the zero residual does not prove the effects are independent and identified the recharge only run needed to test their interaction. ` |
+| `Mark Schaefer` | `D` | `checked the net water balance for the base, scenario and wells_only case.` | `Set a closure limit that seemed acceptable, then calculated the total water balance by summing up all in- and outflows. All discrepancies undershot the 0.1% maximum acceptable error target. Individual contribution of which source contributed which water was not inside of the scope of this extension, thus it remains an open question and would require extensive particle tracking.` |
+| `Mark Schaefer` | `F` | `checked for presence of all required export files, no issues were found.` | `presence of file may not indicate an error-free computation, thus various checks were run: did we have invalid (NaN) cells? Answer: No, and even between different states, all values are congruent with each other (subtracting results from different states does not result in invalid cells). Errors in the base data set (boundary locations, correctness of hydroconductivity values) were not checked and are thus a source of error.` |
+| `Thomas Bolli` | `B` | `retrieved and plotted key values of PRT (forward and backward)` | `calculated the recirculation factor and compared mean PRT arrival time against transport peak arrival time, concluding on a fairly strong hydraulic recirculation and that PRT and transport times simulate two different physical processes at different locations` |
+| `Thomas Bolli` | `E` | `plotted the breakthrough curve, retrieved arrival time and if the threshold was reached and wrote the interpretation. ` | `inverted the linear solute transport response to find critical source concentration with mesh sensivity, computed peak attenuation and the arrival time of the total concentration-weighted centroid and compared to the peak arrival time. Local mean conductivity and and aquifer thickness retrieved from the transport case study file was used to calculate the capture half-width of the well at full pumping rate and confirmed the spill site to line within.` |
 
 - [ ] Every member owns **two** cards with extensions. *(Two-member group: one of you
       also carries the short card, so that member has three rows below — mark it
@@ -51,11 +51,11 @@ One row per card — state what you produced **and what your extension added**.
 | Report section | Drafted by |
 |---|---|
 | Conceptual model, synthesis, limitations, conclusion | whole group |
-| Method — flow | `<flow steward>` |
-| Method — transport | `<transport steward>` |
-| Results — `<card>` + `<card>` | `<name>` |
-| Results — `<card>` + `<card>` | `<name>` |
-| Results — `<card>` + `<card>` | `<name>` |
+| Method — flow | `Grant Kawamoto` |
+| Method — transport | `Thomas Bolli` |
+| Results — `A` + `C` | `Grant Kawamoto` |
+| Results — `B` + `E` | `Thomas Bolli` |
+| Results — `D` + `F` | `Mark Schaefer` |
 
 - [ ] Every **computed** number quoted in `report.pdf` appears in a table under
       `tables/` produced from the frozen bundle. (Values you were *given* — α_L,
